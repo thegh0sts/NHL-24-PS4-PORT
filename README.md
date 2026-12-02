@@ -1,3 +1,5 @@
+<img width="1672" height="941" alt="NHL 24 Recomp Ice Action" src="https://github.com/user-attachments/assets/a8a36e45-5d2f-4adb-9f2a-881372c93c22" />
+
 # NHL 24 PS4 Port for Windows
 
 This project runs the **PS4 version** of *EA SPORTS NHL 24* natively on Windows. It isn't an emulator
