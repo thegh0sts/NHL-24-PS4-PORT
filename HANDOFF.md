@@ -1,6 +1,7 @@
 # NHL 24 PS4 port: handoff notes (2026-11-15)
 
-Repo: `C:\Users\kshla\source\repos\NHL-24-PS4-PORT`, built from the NHL 19 port (the last run's
+Repo: `H:\repos\NHL-24-PS4-PORT` (moved from `C:\Users\kshla\source\repos` on 2026-12-13;
+in MSYS2: `cd /h/repos/NHL-24-PS4-PORT`), built from the NHL 19 port (the last run's
 version string: `0.1.0-12-g01d7b14-dirty`). README.md and packaging/windows/README-Windows.md were
 rewritten for NHL 24 on 2026-11-19. Not touched since
 2026-11-10. These notes were written from the repo's files and its last run log; the earlier
